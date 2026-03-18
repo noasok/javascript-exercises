@@ -1,0 +1,53 @@
+// 1 Use the map function to convert an array of numbers into an array of strings.
+
+// 2 Use the filter function to get all the even numbers from an array.
+
+// 3 Use the reduce function to find the sum of an array of numbers.
+
+// 4 Combine map and filter to convert all even numbers in an array to strings, leaving odd numbers unchanged.
+
+// 5 Use the some function to check if an array includes at least one number greater than 10.
+
+// 6 Use the every function to check if all elements in an array are strings.
+
+// 7 Use the find function to get the first element in an array that is greater than 10.
+
+// 8 Use the findIndex function to find the position of the first number greater than 10 in an array.
+
+// 9 Use the sort method to sort an array of numbers in ascending order.
+
+// 10 Use the sort method to sort an array of strings in descending order.
+
+// 11 Create a function that removes all falsy values from an array using filter.
+
+// 12 Use reduce to count the occurrence of each number in an array and return an object.
+
+// 13 Use map to create a new array containing the square of each number in the original array.
+
+// 14 Write a function using filter to exclude a specific value from an array.
+
+// 15 Use the some function to determine if any array element is of type 'number'.
+
+// 16 Use the every function to check if every element in an array is greater than 0.
+
+// 17 Use reduce to concatenate strings in an array, separating them by a space character.
+
+// 18 Use map to double each number in an array, then use filter to keep only those that are greater than 10.
+
+// 19 Write a function that takes an array of users (objects) and returns an array of usernames using map (assume each object in the array has property username).
+
+// 20 Write a function that receives an array of objects, a name of a property and a value and uses find to locate the first object in the array with a specified property value.
+
+// 21 Create a function that returns a new array with each element multiplied by its index using map.
+
+// 22 Use the reduce method to find the maximum number in an array.
+
+// 23 Write a function using filter to remove specific items from an array based on a callback condition.
+
+// 24 Use the some function to check if there exists an element in the array that is a palindrome (assume all values are strings).
+
+// 25 Implement a custom function that mimics the behavior of the map function without using Array.prototype.map.
+
+// 26 Implement a custom function that mimics the behavior of the filter function without using Array.prototype.filter.
+
+// 27 Create a function that uses reduce to count the number of each character in a string.
