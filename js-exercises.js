@@ -1,5 +1,7 @@
 // 1 Use the map function to convert an array of numbers into an array of strings.
-
+function stringsConverter(numbers) {
+    return numbers.map(number => number.toString());
+}
 // 2 Use the filter function to get all the even numbers from an array.
 
 // 3 Use the reduce function to find the sum of an array of numbers.
