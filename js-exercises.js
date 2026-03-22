@@ -1,14 +1,16 @@
-numbers = [1, 2, 3, 4, 11, 20];
+numbers = [1, 2, 3, 4, 11, 20, 4];
+strings = ["hellooo", "roniiii"];
+
 console.log(`ex1: ${stringsConverter(numbers)}`);
 console.log(`ex2: ${filterEvenNumbers(numbers)}`);
 console.log(`ex3: ${sumNumbers(numbers)}`);
 console.log(`ex5: ${includesGreaterThanTen(numbers)}`);
+console.log(`ex6: ${isAllStrings(strings)}`);
 console.log(`ex7: ${findFirstGreaterThanTen(numbers)}`);
 console.log(`ex8: ${findFirstIndexGreaterThanTen(numbers)}`);
+console.log(`ex9: ${sortAscending(numbers)}`);
 
 
-strings = ["hellooo", "roniiii"];
-console.log(`ex6: ${isAllStrings(strings)}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -46,7 +48,9 @@ function findFirstIndexGreaterThanTen(numbers) {
     return numbers.findIndex(number => number > 10);
 }
 // 9 Use the sort method to sort an array of numbers in ascending order.
-
+function sortAscending(numbers) {
+    return numbers.sort((a, b) => a - b);
+}
 // 10 Use the sort method to sort an array of strings in descending order.
 
 // 11 Create a function that removes all falsy values from an array using filter.
