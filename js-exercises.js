@@ -17,6 +17,9 @@ function sumNumbers(numbers) {
 }
 
 // 4 Combine map and filter to convert all even numbers in an array to strings, leaving odd numbers unchanged.
+function convertEvenToString(numbers){
+    return numbers.filter(number => number % 2 == 0).map(number => number.toString());
+}
 
 // 5 Use the some function to check if an array includes at least one number greater than 10.
 
