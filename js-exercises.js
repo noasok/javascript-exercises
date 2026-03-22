@@ -1,5 +1,6 @@
 numbers = [1, 2, 3, 4, 11, 20, 4];
 strings = ["hellooo", "roniiii"];
+bools = [false, true, true, true, false];
 
 console.log(`ex1: ${stringsConverter(numbers)}`);
 console.log(`ex2: ${filterEvenNumbers(numbers)}`);
@@ -10,6 +11,7 @@ console.log(`ex7: ${findFirstGreaterThanTen(numbers)}`);
 console.log(`ex8: ${findFirstIndexGreaterThanTen(numbers)}`);
 console.log(`ex9: ${sortAscending(numbers)}`);
 console.log(`ex10: ${sortDescending(numbers)}`);
+console.log(`ex11: ${falseFilter(bools)}`);
 
 
 
@@ -57,7 +59,9 @@ function sortDescending(numbers) {
     return numbers.sort((a, b) => b - a);
 }
 // 11 Create a function that removes all falsy values from an array using filter.
-
+function falseFilter(array) {
+    return array.filter(value => value !== false);
+}
 // 12 Use reduce to count the occurrence of each number in an array and return an object.
 
 // 13 Use map to create a new array containing the square of each number in the original array.
