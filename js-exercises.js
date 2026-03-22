@@ -9,6 +9,7 @@ console.log(`ex6: ${isAllStrings(strings)}`);
 console.log(`ex7: ${findFirstGreaterThanTen(numbers)}`);
 console.log(`ex8: ${findFirstIndexGreaterThanTen(numbers)}`);
 console.log(`ex9: ${sortAscending(numbers)}`);
+console.log(`ex10: ${sortDescending(numbers)}`);
 
 
 
@@ -52,7 +53,9 @@ function sortAscending(numbers) {
     return numbers.sort((a, b) => a - b);
 }
 // 10 Use the sort method to sort an array of strings in descending order.
-
+function sortDescending(numbers) {
+    return numbers.sort((a, b) => b - a);
+}
 // 11 Create a function that removes all falsy values from an array using filter.
 
 // 12 Use reduce to count the occurrence of each number in an array and return an object.
