@@ -3,7 +3,9 @@ function stringsConverter(numbers) {
     return numbers.map(number => number.toString());
 }
 // 2 Use the filter function to get all the even numbers from an array.
-
+function filterEvenNumbers(numbers){
+    return numbers.filter(number => number % 2 === 0);
+}
 // 3 Use the reduce function to find the sum of an array of numbers.
 
 // 4 Combine map and filter to convert all even numbers in an array to strings, leaving odd numbers unchanged.
