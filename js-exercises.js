@@ -4,6 +4,9 @@ console.log(`ex2: ${filterEvenNumbers(numbers)}`);
 console.log(`ex3: ${sumNumbers(numbers)}`);
 console.log(`ex5: ${includesGreaterThanTen(numbers)}`);
 
+strings = ["hellooo", "roniiii"];
+console.log(`ex6: ${isAllStrings(strings)}`);
+
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
 function stringsConverter(numbers) {
@@ -28,9 +31,13 @@ function includesGreaterThanTen(numbers) {
     return numbers.some(number => number > 10);
 }
 // 6 Use the every function to check if all elements in an array are strings.
-
+function isAllStrings(array) {
+    return array.every(value => typeof value === "string");
+}
 // 7 Use the find function to get the first element in an array that is greater than 10.
-
+function findFirstGreaterThanTen(numbers) {
+    return numbers.find(number => number > 10);
+}
 // 8 Use the findIndex function to find the position of the first number greater than 10 in an array.
 
 // 9 Use the sort method to sort an array of numbers in ascending order.
