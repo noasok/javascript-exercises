@@ -1,12 +1,20 @@
+numbers = [1, 2, 3, 4];
+console.log(`ex1: ${stringsConverter(numbers)}`);
+console.log(`ex2: ${filterEvenNumbers(numbers)}`);
+console.log(`ex3: ${sumNumbers(numbers)}`);
+
 // 1 Use the map function to convert an array of numbers into an array of strings.
 function stringsConverter(numbers) {
     return numbers.map(number => number.toString());
 }
 // 2 Use the filter function to get all the even numbers from an array.
-function filterEvenNumbers(numbers){
+function filterEvenNumbers(numbers) {
     return numbers.filter(number => number % 2 === 0);
 }
 // 3 Use the reduce function to find the sum of an array of numbers.
+function sumNumbers(numbers) {
+    return numbers.reduce((acc, num) => acc + num, 0);
+}
 
 // 4 Combine map and filter to convert all even numbers in an array to strings, leaving odd numbers unchanged.
 
