@@ -1,8 +1,11 @@
-numbers = [1, 2, 3, 4];
+numbers = [1, 2, 3, 4, 11, 20];
 console.log(`ex1: ${stringsConverter(numbers)}`);
 console.log(`ex2: ${filterEvenNumbers(numbers)}`);
 console.log(`ex3: ${sumNumbers(numbers)}`);
 console.log(`ex5: ${includesGreaterThanTen(numbers)}`);
+console.log(`ex7: ${findFirstGreaterThanTen(numbers)}`);
+console.log(`ex8: ${findFirstIndexGreaterThanTen(numbers)}`);
+
 
 strings = ["hellooo", "roniiii"];
 console.log(`ex6: ${isAllStrings(strings)}`);
@@ -39,7 +42,9 @@ function findFirstGreaterThanTen(numbers) {
     return numbers.find(number => number > 10);
 }
 // 8 Use the findIndex function to find the position of the first number greater than 10 in an array.
-
+function findFirstIndexGreaterThanTen(numbers) {
+    return numbers.findIndex(number => number > 10);
+}
 // 9 Use the sort method to sort an array of numbers in ascending order.
 
 // 10 Use the sort method to sort an array of strings in descending order.
