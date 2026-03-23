@@ -16,6 +16,7 @@ console.log(`ex12: ${JSON.stringify(countOccurrence(numbers))}`);
 console.log(`ex13: ${JSON.stringify(squareArray(numbers))}`);
 console.log(`ex14: ${JSON.stringify(excludeNumber(numbers, 4))}`);
 console.log(`ex15: ${JSON.stringify(includesNumber(numbers))}`);
+console.log(`ex16: ${JSON.stringify(checkAllPositive(numbers))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -84,7 +85,9 @@ function includesNumber(array) {
     return array.some(value => typeof value === "number");
 }
 // 16 Use the every function to check if every element in an array is greater than 0.
-
+function checkAllPositive(numbers) {
+    return numbers.every(number => number > 0);
+}
 // 17 Use reduce to concatenate strings in an array, separating them by a space character.
 
 // 18 Use map to double each number in an array, then use filter to keep only those that are greater than 10.
