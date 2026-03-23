@@ -26,6 +26,7 @@ console.log(`ex18: ${JSON.stringify(doubleNumbersGraterThanTen(numbers))}`);
 console.log(`ex19: ${JSON.stringify(getUsernames(users))}`);
 console.log(`ex20: ${JSON.stringify(getSpecificValue(users, "name", "noa"))}`);
 console.log(`ex21: ${JSON.stringify(multipliedByIndex(numbers))}`);
+console.log(`ex22: ${JSON.stringify(findMaxNumber(numbers))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -118,7 +119,11 @@ function multipliedByIndex(numbers) {
     return numbers.map((number, index) => numbers[index] = number * index);
 }
 // 22 Use the reduce method to find the maximum number in an array.
-
+function findMaxNumber(numbers) {
+    return numbers.reduce((max, current) =>
+        current > max ? current : max
+    );
+}
 // 23 Write a function using filter to remove specific items from an array based on a callback condition.
 
 // 24 Use the some function to check if there exists an element in the array that is a palindrome (assume all values are strings).
