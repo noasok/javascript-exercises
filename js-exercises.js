@@ -14,6 +14,8 @@ console.log(`ex10: ${JSON.stringify(sortDescending(numbers))}`);
 console.log(`ex11: ${JSON.stringify(falseFilter(bools))}`);
 console.log(`ex12: ${JSON.stringify(countOccurrence(numbers))}`);
 console.log(`ex13: ${JSON.stringify(squareArray(numbers))}`);
+console.log(`ex14: ${JSON.stringify(excludeNumber(numbers, 4))}`);
+
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
 function stringsConverter(numbers) {
@@ -73,7 +75,9 @@ function squareArray(numbers) {
     return numbers.map(number => number * number);
 }
 // 14 Write a function using filter to exclude a specific value from an array.
-
+function excludeNumber(numbers, value) {
+    return numbers.filter(number => number != value);
+}
 // 15 Use the some function to determine if any array element is of type 'number'.
 
 // 16 Use the every function to check if every element in an array is greater than 0.
