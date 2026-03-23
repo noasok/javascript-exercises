@@ -1,0 +1,45 @@
+const str = "Hi Noa, good luck in your JavaScript exercises!";
+
+// 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
+
+// 2 Count the number of vowels (a, e, i , o, u) in the string stored in 'str'.
+
+// 3 Find the index of the second occurence of the letter 'o' in the string stored in 'str'.
+
+// 4 Extract the first 10 characters from the string stored in 'str'.
+
+// 5 Convert the string stored in 'str' into an array of characters.
+
+// 6 Replace all spaces in the string stored in 'str' with hypends '-'.
+
+// 7 Extract the substring between the 5th and 15th characters (inclusive) from the string stored in 'str'.
+
+// 8 Concatenate the string stored in 'str' with another string: "Have a great day!".
+
+// 9 Remove all occurences of the word 'the' from the string stored in 'str'.
+
+// 10 Convert the string stored in 'str' into camelCase
+
+// 11 Remove all duplicate characters from the string stored in 'str'.
+
+// 12 Insert the string "string" before the word 'exercises' in the string stored in 'str'.
+
+// 13 Swap the case of all the letters in the string stored in 'str'.
+
+// 14 Find the longest substring of consecutive repeating characters in the string stored in 'str'.
+
+// 15 Remove the last word from the string stored in 'str'.
+
+// 16 Capitalize each word in the string stored in 'str'.
+
+// 17 Reverse each word in the string stored in 'str'.
+
+// 18 Replace each letter in the string stored in 'str' with the letter following it in the alphabet (e.g, 'a' becomes 'b', 'b' becomes 'c', etc.).
+
+// 19 Insert a comma after every third character in the string stored in 'str'.
+
+// 20 Find the most frequent character in the string stored in 'str'.
+
+// 21 Write a function the rotates the string stored in 'str' by a certain number of positions (e.g., if rotating by 1, 'abc' becomes 'cab').
+
+// 22 Check if the string stored in 'str' is a valid palindrome when considering only alphanumeric characters and ignoring case.
