@@ -1,6 +1,10 @@
 numbers = [1, 2, 3, 4, 11, 20, 4];
 strings = ["hellooo", "roniiii"];
 bools = [false, true, true, true, false];
+users = [
+    { name: "noa", age: 19 },
+    { name: "tomer", age: 21 }
+];
 
 console.log(`ex1: ${JSON.stringify(stringsConverter(numbers))}`);
 console.log(`ex2: ${JSON.stringify(filterEvenNumbers(numbers))}`);
@@ -19,6 +23,7 @@ console.log(`ex15: ${JSON.stringify(includesNumber(numbers))}`);
 console.log(`ex16: ${JSON.stringify(checkAllPositive(numbers))}`);
 console.log(`ex17: ${JSON.stringify(concatenateStrings(strings))}`);
 console.log(`ex18: ${JSON.stringify(doubleNumbersGraterThanTen(numbers))}`);
+console.log(`ex19: ${JSON.stringify(getUsernames(users))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -99,7 +104,9 @@ function doubleNumbersGraterThanTen(numbers) {
     return numbers.map(number => number + number).filter(number => number > 10);
 }
 // 19 Write a function that takes an array of users (objects) and returns an array of usernames using map (assume each object in the array has property username).
-
+function getUsernames(users) {
+    return users.map(user => user.name);
+}
 // 20 Write a function that receives an array of objects, a name of a property and a value and uses find to locate the first object in the array with a specified property value.
 
 // 21 Create a function that returns a new array with each element multiplied by its index using map.
