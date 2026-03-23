@@ -2,19 +2,17 @@ numbers = [1, 2, 3, 4, 11, 20, 4];
 strings = ["hellooo", "roniiii"];
 bools = [false, true, true, true, false];
 
-console.log(`ex1: ${stringsConverter(numbers)}`);
-console.log(`ex2: ${filterEvenNumbers(numbers)}`);
+console.log(`ex1: ${JSON.stringify(stringsConverter(numbers))}`);
+console.log(`ex2: ${JSON.stringify(filterEvenNumbers(numbers))}`);
 console.log(`ex3: ${sumNumbers(numbers)}`);
 console.log(`ex5: ${includesGreaterThanTen(numbers)}`);
 console.log(`ex6: ${isAllStrings(strings)}`);
 console.log(`ex7: ${findFirstGreaterThanTen(numbers)}`);
 console.log(`ex8: ${findFirstIndexGreaterThanTen(numbers)}`);
-console.log(`ex9: ${sortAscending(numbers)}`);
-console.log(`ex10: ${sortDescending(numbers)}`);
-console.log(`ex11: ${falseFilter(bools)}`);
-
-
-
+console.log(`ex9: ${JSON.stringify(sortAscending(numbers))}`);
+console.log(`ex10: ${JSON.stringify(sortDescending(numbers))}`);
+console.log(`ex11: ${JSON.stringify(falseFilter(bools))}`);
+console.log(`ex12: ${JSON.stringify(countOccurrence(numbers))}`);
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
 function stringsConverter(numbers) {
@@ -26,7 +24,7 @@ function filterEvenNumbers(numbers) {
 }
 // 3 Use the reduce function to find the sum of an array of numbers.
 function sumNumbers(numbers) {
-    return numbers.reduce((acc, num) => acc + num, 0);
+    return numbers.reduce((sum, currentNumber) => sum + currentNumber, 0);
 }
 
 // 4 Combine map and filter to convert all even numbers in an array to strings, leaving odd numbers unchanged.
@@ -63,7 +61,12 @@ function falseFilter(array) {
     return array.filter(value => value !== false);
 }
 // 12 Use reduce to count the occurrence of each number in an array and return an object.
-
+function countOccurrence(numbers) {
+    return numbers.reduce((counter, currentNumber) => {
+        counter[currentNumber] = (counter[currentNumber] || 0) + 1;
+        return counter;
+    }, {});
+}
 // 13 Use map to create a new array containing the square of each number in the original array.
 
 // 14 Write a function using filter to exclude a specific value from an array.
