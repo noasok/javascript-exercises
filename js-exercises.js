@@ -13,6 +13,7 @@ console.log(`ex9: ${JSON.stringify(sortAscending(numbers))}`);
 console.log(`ex10: ${JSON.stringify(sortDescending(numbers))}`);
 console.log(`ex11: ${JSON.stringify(falseFilter(bools))}`);
 console.log(`ex12: ${JSON.stringify(countOccurrence(numbers))}`);
+console.log(`ex13: ${JSON.stringify(squareArray(numbers))}`);
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
 function stringsConverter(numbers) {
@@ -68,7 +69,9 @@ function countOccurrence(numbers) {
     }, {});
 }
 // 13 Use map to create a new array containing the square of each number in the original array.
-
+function squareArray(numbers) {
+    return numbers.map(number => number * number);
+}
 // 14 Write a function using filter to exclude a specific value from an array.
 
 // 15 Use the some function to determine if any array element is of type 'number'.
