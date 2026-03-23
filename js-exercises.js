@@ -18,6 +18,7 @@ console.log(`ex14: ${JSON.stringify(excludeNumber(numbers, 4))}`);
 console.log(`ex15: ${JSON.stringify(includesNumber(numbers))}`);
 console.log(`ex16: ${JSON.stringify(checkAllPositive(numbers))}`);
 console.log(`ex17: ${JSON.stringify(concatenateStrings(strings))}`);
+console.log(`ex18: ${JSON.stringify(doubleNumbersGraterThanTen(numbers))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -91,10 +92,12 @@ function checkAllPositive(numbers) {
 }
 // 17 Use reduce to concatenate strings in an array, separating them by a space character.
 function concatenateStrings(strings) {
-    return strings.reduce((result, currentString) =>  result + " " + currentString);
+    return strings.reduce((result, currentString) => result + " " + currentString);
 }
 // 18 Use map to double each number in an array, then use filter to keep only those that are greater than 10.
-
+function doubleNumbersGraterThanTen(numbers) {
+    return numbers.map(number => number + number).filter(number => number > 10);
+}
 // 19 Write a function that takes an array of users (objects) and returns an array of usernames using map (assume each object in the array has property username).
 
 // 20 Write a function that receives an array of objects, a name of a property and a value and uses find to locate the first object in the array with a specified property value.
