@@ -108,7 +108,9 @@ function getUsernames(users) {
     return users.map(user => user.name);
 }
 // 20 Write a function that receives an array of objects, a name of a property and a value and uses find to locate the first object in the array with a specified property value.
-
+function getSpecificValue(objects, property, value) {
+    return objects.find(object => object[property] === value);
+}
 // 21 Create a function that returns a new array with each element multiplied by its index using map.
 
 // 22 Use the reduce method to find the maximum number in an array.
