@@ -24,6 +24,8 @@ console.log(`ex16: ${JSON.stringify(checkAllPositive(numbers))}`);
 console.log(`ex17: ${JSON.stringify(concatenateStrings(strings))}`);
 console.log(`ex18: ${JSON.stringify(doubleNumbersGraterThanTen(numbers))}`);
 console.log(`ex19: ${JSON.stringify(getUsernames(users))}`);
+console.log(`ex20: ${JSON.stringify(getSpecificValue(users, "name", "noa"))}`);
+console.log(`ex21: ${JSON.stringify(multipliedByIndex(numbers))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -112,7 +114,9 @@ function getSpecificValue(objects, property, value) {
     return objects.find(object => object[property] === value);
 }
 // 21 Create a function that returns a new array with each element multiplied by its index using map.
-
+function multipliedByIndex(numbers) {
+    return numbers.map((number, index) => numbers[index] = number * index);
+}
 // 22 Use the reduce method to find the maximum number in an array.
 
 // 23 Write a function using filter to remove specific items from an array based on a callback condition.
