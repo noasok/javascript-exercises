@@ -27,6 +27,7 @@ console.log(`ex19: ${JSON.stringify(getUsernames(users))}`);
 console.log(`ex20: ${JSON.stringify(getSpecificValue(users, "name", "noa"))}`);
 console.log(`ex21: ${JSON.stringify(multipliedByIndex(numbers))}`);
 console.log(`ex22: ${JSON.stringify(findMaxNumber(numbers))}`);
+console.log(`ex23: ${JSON.stringify(removeByCondition(numbers, number => number > 10))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -125,7 +126,9 @@ function findMaxNumber(numbers) {
     );
 }
 // 23 Write a function using filter to remove specific items from an array based on a callback condition.
-
+function removeByCondition(array, condition) {
+    return array.filter(value => condition(value));
+}
 // 24 Use the some function to check if there exists an element in the array that is a palindrome (assume all values are strings).
 
 // 25 Implement a custom function that mimics the behavior of the map function without using Array.prototype.map.
