@@ -5,6 +5,7 @@ console.log(countVowels(str));
 console.log(secondOOccurence(str));
 console.log(extractTen(str));
 console.log(convertToArray(str));
+console.log(replaceSpaces(str));
 
 
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
@@ -24,15 +25,17 @@ function secondOOccurence(str) {
     return firstIndex > -1 ? str.toLowerCase().indexOf('o', firstIndex + 1) : -1;
 }
 // 4 Extract the first 10 characters from the string stored in 'str'.
-function extractTen(str){
+function extractTen(str) {
     return str.slice(10);
 }
 // 5 Convert the string stored in 'str' into an array of characters.
-function convertToArray(str){
+function convertToArray(str) {
     return str.split("");
 }
 // 6 Replace all spaces in the string stored in 'str' with hypends '-'.
-
+function replaceSpaces(str) {
+    return str.replaceAll(" ", "-");
+}
 // 7 Extract the substring between the 5th and 15th characters (inclusive) from the string stored in 'str'.
 
 // 8 Concatenate the string stored in 'str' with another string: "Have a great day!".
