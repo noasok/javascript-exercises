@@ -1,13 +1,18 @@
 const str = "Hi Noa, good luck in your JavaScript exercises!";
 
 console.log(containsJavaScript(str));
-
+console.log(JSON.stringify(countVowels(str)));
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
 function containsJavaScript(str) {
     return str.toLowerCase().includes("javascript");
 }
 // 2 Count the number of vowels (a, e, i , o, u) in the string stored in 'str'.
-
+function countVowels(str) {
+    const vowels = "aeiou";
+    return str.toLowerCase().split("").reduce((count, letter) => {
+            return vowels.includes(letter) ? count + 1 : count;
+        }, 0);
+}
 // 3 Find the index of the second occurence of the letter 'o' in the string stored in 'str'.
 
 // 4 Extract the first 10 characters from the string stored in 'str'.
