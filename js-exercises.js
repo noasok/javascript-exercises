@@ -30,6 +30,7 @@ console.log(`ex22: ${JSON.stringify(findMaxNumber(numbers))}`);
 console.log(`ex23: ${JSON.stringify(removeByCondition(numbers, number => number > 10))}`);
 console.log(`ex24: ${JSON.stringify(containsPalindrom(strings))}`);
 console.log(`ex25: ${JSON.stringify(customMap(numbers, number => number * number))}`);
+console.log(`ex27: ${JSON.stringify(countCharacter("noasok"))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -154,3 +155,10 @@ function customFilter(array, condition) {
     return result;
 }
 // 27 Create a function that uses reduce to count the number of each character in a string.
+function countCharacter(string) {
+    string = string.split("");
+    return string.reduce((counter, currentCharacter) => {
+        counter[currentCharacter] = (counter[currentCharacter] || 0) + 1;
+        return counter;
+    }, {});
+}
