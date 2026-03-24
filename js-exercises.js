@@ -144,5 +144,13 @@ function customMap(array, callback) {
     return result;
 }
 // 26 Implement a custom function that mimics the behavior of the filter function without using Array.prototype.filter.
-
+function customFilter(array, condition) {
+    let result = [];
+    for (let i = 0; i < array.length; i++) {
+        if (condition(array[i])) {
+            result.push(array[i]);
+        }
+    }
+    return result;
+}
 // 27 Create a function that uses reduce to count the number of each character in a string.
