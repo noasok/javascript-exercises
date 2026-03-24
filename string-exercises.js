@@ -4,6 +4,7 @@ console.log(containsJavaScript(str));
 console.log(countVowels(str));
 console.log(secondOOccurence(str));
 console.log(extractTen(str));
+console.log(convertToArray(str));
 
 
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
@@ -27,7 +28,9 @@ function extractTen(str){
     return str.slice(10);
 }
 // 5 Convert the string stored in 'str' into an array of characters.
-
+function convertToArray(str){
+    return str.split("");
+}
 // 6 Replace all spaces in the string stored in 'str' with hypends '-'.
 
 // 7 Extract the substring between the 5th and 15th characters (inclusive) from the string stored in 'str'.
