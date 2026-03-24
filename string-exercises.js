@@ -6,6 +6,7 @@ console.log(secondOOccurence(str));
 console.log(extractTen(str));
 console.log(convertToArray(str));
 console.log(replaceSpaces(str));
+console.log(extractSubstring(str));
 
 
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
@@ -37,7 +38,9 @@ function replaceSpaces(str) {
     return str.replaceAll(" ", "-");
 }
 // 7 Extract the substring between the 5th and 15th characters (inclusive) from the string stored in 'str'.
-
+function extractSubstring(str) {
+    return str.slice(4, 15);
+}
 // 8 Concatenate the string stored in 'str' with another string: "Have a great day!".
 
 // 9 Remove all occurences of the word 'the' from the string stored in 'str'.
