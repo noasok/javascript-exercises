@@ -9,6 +9,7 @@ console.log(replaceSpaces(str));
 console.log(extractSubstring(str));
 console.log(concatenateString(str));
 console.log(removeOccurences(str));
+console.log(convertToCamelCase(str));
 
 
 
@@ -49,11 +50,13 @@ function concatenateString(str) {
     return str.concat(" Have a great day!");
 }
 // 9 Remove all occurences of the word 'the' from the string stored in 'str'.
-function removeOccurences(str){
+function removeOccurences(str) {
     return str.replaceAll(" the ", " ");
 }
 // 10 Convert the string stored in 'str' into camelCase
-
+function convertToCamelCase(str) {
+    return str.replaceAll(" ", "_");
+}
 // 11 Remove all duplicate characters from the string stored in 'str'.
 
 // 12 Insert the string "string" before the word 'exercises' in the string stored in 'str'.
