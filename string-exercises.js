@@ -3,6 +3,8 @@ const str = "Hi Noa, good luck in your JavaScript exercises!";
 console.log(containsJavaScript(str));
 console.log(countVowels(str));
 console.log(secondOOccurence(str));
+console.log(extractTen(str));
+
 
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
 function containsJavaScript(str) {
@@ -21,7 +23,9 @@ function secondOOccurence(str) {
     return firstIndex > -1 ? str.toLowerCase().indexOf('o', firstIndex + 1) : -1;
 }
 // 4 Extract the first 10 characters from the string stored in 'str'.
-
+function extractTen(str){
+    return str.slice(10);
+}
 // 5 Convert the string stored in 'str' into an array of characters.
 
 // 6 Replace all spaces in the string stored in 'str' with hypends '-'.
