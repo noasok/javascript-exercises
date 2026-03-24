@@ -29,6 +29,7 @@ console.log(`ex21: ${JSON.stringify(multipliedByIndex(numbers))}`);
 console.log(`ex22: ${JSON.stringify(findMaxNumber(numbers))}`);
 console.log(`ex23: ${JSON.stringify(removeByCondition(numbers, number => number > 10))}`);
 console.log(`ex24: ${JSON.stringify(containsPalindrom(strings))}`);
+console.log(`ex25: ${JSON.stringify(customMap(numbers, number => number * number))}`);
 
 
 // 1 Use the map function to convert an array of numbers into an array of strings.
@@ -132,12 +133,16 @@ function removeByCondition(array, condition) {
 }
 // 24 Use the some function to check if there exists an element in the array that is a palindrome (assume all values are strings).
 function containsPalindrom(strings) {
-    return strings.some(str =>
-        str === str.split("").reverse().join("")
-    );
+    return strings.some(str => str === str.split("").reverse().join(""));
 }
 // 25 Implement a custom function that mimics the behavior of the map function without using Array.prototype.map.
-
+function customMap(array, callback) {
+    let result = [];
+    for (let i = 0; i < array.length; i++) {
+        result[i] = callback(array[i]);
+    }
+    return result;
+}
 // 26 Implement a custom function that mimics the behavior of the filter function without using Array.prototype.filter.
 
 // 27 Create a function that uses reduce to count the number of each character in a string.
