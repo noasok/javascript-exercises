@@ -1,7 +1,9 @@
 const str = "Hi Noa, good luck in your JavaScript exercises!";
 
 console.log(containsJavaScript(str));
-console.log(JSON.stringify(countVowels(str)));
+console.log(countVowels(str));
+console.log(secondOOccurence(str));
+
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
 function containsJavaScript(str) {
     return str.toLowerCase().includes("javascript");
@@ -10,11 +12,14 @@ function containsJavaScript(str) {
 function countVowels(str) {
     const vowels = "aeiou";
     return str.toLowerCase().split("").reduce((count, letter) => {
-            return vowels.includes(letter) ? count + 1 : count;
-        }, 0);
+        return vowels.includes(letter) ? count + 1 : count;
+    }, 0);
 }
 // 3 Find the index of the second occurence of the letter 'o' in the string stored in 'str'.
-
+function secondOOccurence(str) {
+    let firstIndex = str.toLowerCase().indexOf('o');
+    return firstIndex > -1 ? str.toLowerCase().indexOf('o', firstIndex + 1) : -1;
+}
 // 4 Extract the first 10 characters from the string stored in 'str'.
 
 // 5 Convert the string stored in 'str' into an array of characters.
