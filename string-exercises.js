@@ -7,6 +7,8 @@ console.log(extractTen(str));
 console.log(convertToArray(str));
 console.log(replaceSpaces(str));
 console.log(extractSubstring(str));
+console.log(concatenateString(str));
+
 
 
 // 1 Check if the string stored in 'str' contains the word 'JavaScript' regardless of case.
@@ -42,7 +44,9 @@ function extractSubstring(str) {
     return str.slice(4, 15);
 }
 // 8 Concatenate the string stored in 'str' with another string: "Have a great day!".
-
+function concatenateString(str) {
+    return str.concat(" Have a great day!");
+}
 // 9 Remove all occurences of the word 'the' from the string stored in 'str'.
 
 // 10 Convert the string stored in 'str' into camelCase
