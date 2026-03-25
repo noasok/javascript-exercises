@@ -77,7 +77,7 @@ function sortDescending(numbers) {
 }
 // 11 Create a function that removes all falsy values from an array using filter.
 function falseFilter(array) {
-    return array.filter(value => Boolean(value));
+    return array.filter(Boolean);
 }
 // 12 Use reduce to count the occurrence of each number in an array and return an object.
 function countOccurrence(numbers) {
