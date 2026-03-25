@@ -10,6 +10,7 @@ console.log(extractSubstring(str));
 console.log(concatenateString(str));
 console.log(removeOccurences(str));
 console.log(convertToCamelCase(str));
+console.log(removeDuplicates(str));
 
 
 
@@ -58,7 +59,11 @@ function convertToCamelCase(str) {
     return str.replaceAll(" ", "_");
 }
 // 11 Remove all duplicate characters from the string stored in 'str'.
-
+function removeDuplicates(str){
+    return str.split("").reduce((result, letter) =>{
+        return result.includes(letter) ? result : result.concat(letter);
+    },"");
+}
 // 12 Insert the string "string" before the word 'exercises' in the string stored in 'str'.
 
 // 13 Swap the case of all the letters in the string stored in 'str'.
