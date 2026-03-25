@@ -11,6 +11,7 @@ console.log(concatenateString(str));
 console.log(removeOccurences(str));
 console.log(convertToCamelCase(str));
 console.log(removeDuplicates(str));
+console.log(insertString(str));
 
 
 
@@ -65,7 +66,11 @@ function removeDuplicates(str){
     },"");
 }
 // 12 Insert the string "string" before the word 'exercises' in the string stored in 'str'.
-
+function insertString(str) {
+    return str.split(" ").reduce((result, curr) => {
+        return curr.includes("exercises") ? result.concat("string ", curr) : result.concat(curr, " ");
+    }, "").trim();
+}
 // 13 Swap the case of all the letters in the string stored in 'str'.
 
 // 14 Find the longest substring of consecutive repeating characters in the string stored in 'str'.
