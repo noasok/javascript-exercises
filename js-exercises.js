@@ -77,7 +77,7 @@ function sortDescending(numbers) {
 }
 // 11 Create a function that removes all falsy values from an array using filter.
 function falseFilter(array) {
-    return array.filter(value => value !== false);
+    return array.filter(value => Boolean(value));
 }
 // 12 Use reduce to count the occurrence of each number in an array and return an object.
 function countOccurrence(numbers) {
@@ -104,7 +104,7 @@ function checkAllPositive(numbers) {
 }
 // 17 Use reduce to concatenate strings in an array, separating them by a space character.
 function concatenateStrings(strings) {
-    return strings.reduce((result, currentString) => result + " " + currentString);
+    return strings.reduce((result, current) => result + " " + current, "").trim();
 }
 // 18 Use map to double each number in an array, then use filter to keep only those that are greater than 10.
 function doubleNumbersGraterThanTen(numbers) {
@@ -120,7 +120,7 @@ function getSpecificValue(objects, property, value) {
 }
 // 21 Create a function that returns a new array with each element multiplied by its index using map.
 function multipliedByIndex(numbers) {
-    return numbers.map((number, index) => numbers[index] = number * index);
+    return numbers.map((number, index) => number * index);
 }
 // 22 Use the reduce method to find the maximum number in an array.
 function findMaxNumber(numbers) {
@@ -138,7 +138,7 @@ function containsPalindrom(strings) {
 }
 // 25 Implement a custom function that mimics the behavior of the map function without using Array.prototype.map.
 function customMap(array, callback) {
-    let result = [];
+    const result = [];
     for (let i = 0; i < array.length; i++) {
         result[i] = callback(array[i]);
     }
@@ -146,8 +146,8 @@ function customMap(array, callback) {
 }
 // 26 Implement a custom function that mimics the behavior of the filter function without using Array.prototype.filter.
 function customFilter(array, condition) {
-    let result = [];
-    for (let i = 0; i < array.length; i++) {
+    const result = [];
+    for (const i = 0; i < array.length; i++) {
         if (condition(array[i])) {
             result.push(array[i]);
         }
