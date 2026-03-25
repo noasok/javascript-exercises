@@ -147,7 +147,7 @@ function customMap(array, callback) {
 // 26 Implement a custom function that mimics the behavior of the filter function without using Array.prototype.filter.
 function customFilter(array, condition) {
     const result = [];
-    for (const i = 0; i < array.length; i++) {
+    for (let i = 0; i < array.length; i++) {
         if (condition(array[i])) {
             result.push(array[i]);
         }
