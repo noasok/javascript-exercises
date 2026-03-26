@@ -13,6 +13,7 @@ console.log(convertToCamelCase(str));
 console.log(removeDuplicates(str));
 console.log(insertString(str));
 console.log(swapCase(str));
+console.log(longestConsecutive(str));
 
 
 
@@ -79,7 +80,26 @@ function swapCase(str) {
     }, "");
 }
 // 14 Find the longest substring of consecutive repeating characters in the string stored in 'str'.
+function longestConsecutive(str) {
+    if (str.length === 0)
+        return "";
 
+    let currentSub = str[0];
+    let longestSub = str[0];
+
+    for (let i = 1; i < str.length; i++) {
+        if (str[i] === str[i - 1]) {
+            currentSub += str[i];
+        } else {
+            currentSub = str[i];
+        }
+
+        if (currentSub.length > longestSub.length) {
+            longestSub = currentSub;
+        }
+    }
+    return longestSub;
+}
 // 15 Remove the last word from the string stored in 'str'.
 
 // 16 Capitalize each word in the string stored in 'str'.
