@@ -17,6 +17,7 @@ console.log(longestConsecutive(str));
 console.log(removeLastWord(str));
 console.log(capitalizeWords(str));
 console.log(reverseAllWords(str));
+console.log(replaceToFollowingLetter(str));
 
 
 
@@ -116,7 +117,11 @@ function reverseAllWords(str){
     return str.split(" ").map(word => word.split("").reverse().join("")).join(" ");
 }
 // 18 Replace each letter in the string stored in 'str' with the letter following it in the alphabet (e.g, 'a' becomes 'b', 'b' becomes 'c', etc.).
-
+function replaceToFollowingLetter(str){
+    return str.split("").map(char => {
+        return /^[A-Za-z]+$/.test(char) ? String.fromCharCode(char.charCodeAt(0) + 1) : char;
+    }).join("");
+}
 // 19 Insert a comma after every third character in the string stored in 'str'.
 
 // 20 Find the most frequent character in the string stored in 'str'.
