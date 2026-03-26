@@ -15,6 +15,7 @@ console.log(insertString(str));
 console.log(swapCase(str));
 console.log(longestConsecutive(str));
 console.log(removeLastWord(str));
+console.log(capitalizeWords(str));
 
 
 
@@ -106,7 +107,9 @@ function removeLastWord(str) {
     return str.slice(0, str.lastIndexOf(" "));
 }
 // 16 Capitalize each word in the string stored in 'str'.
-
+function capitalizeWords(str){
+    return str.split(" ").map(word => word[0].toUpperCase() + word.slice(1)).join(" ");
+}
 // 17 Reverse each word in the string stored in 'str'.
 
 // 18 Replace each letter in the string stored in 'str' with the letter following it in the alphabet (e.g, 'a' becomes 'b', 'b' becomes 'c', etc.).
