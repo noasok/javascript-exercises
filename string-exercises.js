@@ -14,6 +14,7 @@ console.log(removeDuplicates(str));
 console.log(insertString(str));
 console.log(swapCase(str));
 console.log(longestConsecutive(str));
+console.log(removeLastWord(str));
 
 
 
@@ -101,7 +102,9 @@ function longestConsecutive(str) {
     return longestSub;
 }
 // 15 Remove the last word from the string stored in 'str'.
-
+function removeLastWord(str) {
+    return str.slice(0, str.lastIndexOf(" "));
+}
 // 16 Capitalize each word in the string stored in 'str'.
 
 // 17 Reverse each word in the string stored in 'str'.
