@@ -18,6 +18,7 @@ console.log(removeLastWord(str));
 console.log(capitalizeWords(str));
 console.log(reverseAllWords(str));
 console.log(replaceToFollowingLetter(str));
+console.log(insrtComma(str));
 
 
 
@@ -109,21 +110,23 @@ function removeLastWord(str) {
     return str.slice(0, str.lastIndexOf(" "));
 }
 // 16 Capitalize each word in the string stored in 'str'.
-function capitalizeWords(str){
+function capitalizeWords(str) {
     return str.split(" ").map(word => word[0].toUpperCase() + word.slice(1)).join(" ");
 }
 // 17 Reverse each word in the string stored in 'str'.
-function reverseAllWords(str){
+function reverseAllWords(str) {
     return str.split(" ").map(word => word.split("").reverse().join("")).join(" ");
 }
 // 18 Replace each letter in the string stored in 'str' with the letter following it in the alphabet (e.g, 'a' becomes 'b', 'b' becomes 'c', etc.).
-function replaceToFollowingLetter(str){
+function replaceToFollowingLetter(str) {
     return str.split("").map(char => {
         return /^[A-Za-z]+$/.test(char) ? String.fromCharCode(char.charCodeAt(0) + 1) : char;
     }).join("");
 }
 // 19 Insert a comma after every third character in the string stored in 'str'.
-
+function insrtComma(str) {
+    return str.split("").map((char, index) => (index + 1) % 3 === 0 ? char + "," : char).join("");
+}
 // 20 Find the most frequent character in the string stored in 'str'.
 
 // 21 Write a function the rotates the string stored in 'str' by a certain number of positions (e.g., if rotating by 1, 'abc' becomes 'cab').
