@@ -19,6 +19,7 @@ console.log(capitalizeWords(str));
 console.log(reverseAllWords(str));
 console.log(replaceToFollowingLetter(str));
 console.log(insrtComma(str));
+console.log(rotateByNUmber(str, 2));
 
 
 
@@ -128,7 +129,20 @@ function insrtComma(str) {
     return str.split("").map((char, index) => (index + 1) % 3 === 0 ? char + "," : char).join("");
 }
 // 20 Find the most frequent character in the string stored in 'str'.
+function mostFrequent(str) {
+    let maxCount = 0;
+    let counter = 0;
+    return str.split("").reduce(currentChar => {
 
+    })
+}
 // 21 Write a function the rotates the string stored in 'str' by a certain number of positions (e.g., if rotating by 1, 'abc' becomes 'cab').
-
+function rotateByNUmber(str, positionNumber) {
+    const strings = str.split(" ");
+    for (let i = 0; i < positionNumber; i++) {
+        const lastString = strings.shift();
+        strings.push(lastString);
+    }
+    return strings.join(" ");
+}
 // 22 Check if the string stored in 'str' is a valid palindrome when considering only alphanumeric characters and ignoring case.
