@@ -20,6 +20,7 @@ console.log(reverseAllWords(str));
 console.log(replaceToFollowingLetter(str));
 console.log(insrtComma(str));
 console.log(rotateByNUmber(str, 2));
+console.log(checkPalindrom("1221"));
 
 
 
@@ -146,3 +147,13 @@ function rotateByNUmber(str, positionNumber) {
     return strings.join(" ");
 }
 // 22 Check if the string stored in 'str' is a valid palindrome when considering only alphanumeric characters and ignoring case.
+function checkPalindrom(str){
+    const chars = str.split("");
+    for(let i = 0; i < chars.length; i++){
+        if(chars[i] !== chars[chars.length - 1 - i] && /^[A-Za-z]+$/.test(chars[i])){
+            return false;
+        }
+    }
+    return true;
+
+}
