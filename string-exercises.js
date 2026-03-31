@@ -19,6 +19,7 @@ console.log(capitalizeWords(str));
 console.log(reverseAllWords(str));
 console.log(replaceToFollowingLetter(str));
 console.log(insrtComma(str));
+console.log(mostFrequent("str"));
 console.log(rotateByNUmber(str, 2));
 console.log(checkPalindrom("1221"));
 
@@ -132,10 +133,23 @@ function insrtComma(str) {
 // 20 Find the most frequent character in the string stored in 'str'.
 function mostFrequent(str) {
     let maxCount = 0;
-    let counter = 0;
-    return str.split("").reduce(currentChar => {
-
-    })
+    let tempCounter = 1;
+    const chars = str.split("");
+    let mostFrequent = chars[0];
+    for (let i = 0; i < chars.length; i++) {
+        const currentChar = chars[i];
+        for (let j = 0; j < chars.length; j++) {
+            if (chars[j] === currentChar) {
+                tempCounter = tempCounter + 1;
+                if (tempCounter > maxCount) {
+                    maxCount = tempCounter;
+                    mostFrequent = currentChar;
+                }
+            }
+        }
+        tempCounter = 1;
+    }
+    return mostFrequent;
 }
 // 21 Write a function the rotates the string stored in 'str' by a certain number of positions (e.g., if rotating by 1, 'abc' becomes 'cab').
 function rotateByNUmber(str, positionNumber) {
@@ -147,13 +161,12 @@ function rotateByNUmber(str, positionNumber) {
     return strings.join(" ");
 }
 // 22 Check if the string stored in 'str' is a valid palindrome when considering only alphanumeric characters and ignoring case.
-function checkPalindrom(str){
+function checkPalindrom(str) {
     const chars = str.split("");
-    for(let i = 0; i < chars.length; i++){
-        if(chars[i] !== chars[chars.length - 1 - i] && /^[A-Za-z]+$/.test(chars[i])){
+    for (let i = 0; i < chars.length; i++) {
+        if (chars[i] !== chars[chars.length - 1 - i] && /^[A-Za-z]+$/.test(chars[i])) {
             return false;
         }
     }
     return true;
-
 }
